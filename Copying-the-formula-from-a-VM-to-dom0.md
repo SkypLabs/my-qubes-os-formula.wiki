@@ -15,7 +15,7 @@ As specified in the [official documentation](https://www.qubes-os.org/doc/copy-f
         VM_TARGET=
         DIR_TARGET=
 
-3. Add the execution permission to the script :
+3. Add the execute permission to the script :
 
         chmod +x copy-from-vm-to-dom0.sh
 
