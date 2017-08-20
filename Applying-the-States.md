@@ -4,7 +4,7 @@ To apply all the states contained in the formula (from dom0's console) :
 
     sudo qubesctl --all state.highstate
 
-## Select your target(s)
+## Selecting your target(s)
 
 You can specify your targets with the `--targets` option (comma separated list) :
 
