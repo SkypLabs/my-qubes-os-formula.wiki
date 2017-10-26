@@ -1,9 +1,13 @@
 # My Qubes OS Formula Documentation
 
+## Development
+
+* [Releasing a New Version](https://github.com/SkypLabs/my-qubes-os-formula/wiki/Releasing-a-new-version)
+
 ## Setup
 
 * [Installation Guide](https://github.com/SkypLabs/my-qubes-os-formula/wiki/Installation-Guide)
-* [Copying the formula from a VM to dom0](https://github.com/SkypLabs/my-qubes-os-formula/wiki/Copying-the-formula-from-a-VM-to-dom0)
+* [Copying the Formula from a VM to dom0](https://github.com/SkypLabs/my-qubes-os-formula/wiki/Copying-the-formula-from-a-VM-to-dom0)
 
 ## Usage
 
