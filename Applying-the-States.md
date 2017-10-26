@@ -1,12 +1,20 @@
+All the commands described in this page must be applied from dom0's console.
+
 ## Applying all the States
 
-To apply all the states contained in the formula (from dom0's console) :
+To apply all the states contained in the formula:
 
     sudo qubesctl --all state.highstate
 
+## Displaying the output
+
+By default, no output will be displayed when a state is applied to a VM. To display the output, the `--show-output` option must be used:
+
+    sudo qubesctl --show-output --all state.highstate
+
 ## Selecting your target(s)
 
-You can specify your targets with the `--targets` option (comma separated list) :
+You can specify your targets with the `--targets` option (comma separated list):
 
     sudo qubesctl --targets custom-untrusted,custom-work state.highstate
 
