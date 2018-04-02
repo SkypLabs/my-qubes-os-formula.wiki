@@ -1,10 +1,22 @@
-All the commands described in this page must be applied from dom0's console.
+**All the commands described in this page must be applied from dom0's console.**
 
 ## Applying all the States
 
 To apply all the states contained in the formula:
 
     sudo qubesctl --all state.highstate
+
+## Applying only one Specific State
+
+To apply only one specific state, it is needed to use `state.sls` instead of `state.highstate`:
+
+    sudo qubesctl --all state.sls <SLS filename>
+
+For example:
+
+    sudo qubesctl --all state.sls my-config.vim
+
+The above command will apply the state `my-config.vim` to all VMs (including dom0) regardless of the top file. To apply a state file to only some specific VMs, you need to use the `--skip-dom0` and the `--targets` options (see the [Selecting your Target(s)](#selecting-your-targets) section).
 
 ## Displaying the Output
 
