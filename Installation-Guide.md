@@ -22,3 +22,7 @@ Once the formula downloaded, you need to copy it to dom0. The method is describe
 The formula is composed of a top file and several states. Before being able to use the formula, you need to enable the top file (from dom0's console) :
 
     sudo qubesctl top.enable my-config
+
+## Using the formula
+
+[This page](https://github.com/SkypLabs/my-qubes-os-formula/wiki/Applying-the-States) describes how to use the formula.
